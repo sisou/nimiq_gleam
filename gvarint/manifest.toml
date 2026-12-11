@@ -7,9 +7,9 @@
 # You should check this file into your source control repository.
 
 packages = [
-  { name = "gleam_stdlib", version = "1.0.3", build_tools = ["gleam"], requirements = [], otp_app = "gleam_stdlib", source = "hex", outer_checksum = "1F543AFBA5D33DA493E6087F4E4C4F20D899411343512686C98A8ABB2963CF22" },
+  { name = "gleam_stdlib", version = "1.3.1", build_tools = ["gleam"], requirements = [], otp_app = "gleam_stdlib", source = "hex", outer_checksum = "69D902D3C23D5559956C5C1A2FAFD5B33CFEC98BD0E9BDD9309A45F2BA9FBA7D" },
   { name = "gleeunit", version = "1.11.0", build_tools = ["gleam"], requirements = ["gleam_stdlib"], otp_app = "gleeunit", source = "hex", outer_checksum = "EC31ABA74256AEA531EDF8169931D775BBB384FED0A8A1BDC4DD9354E3E21826" },
-  { name = "varint", version = "1.6.0", build_tools = ["mix"], requirements = [], otp_app = "varint", source = "hex", outer_checksum = "2B4F4A20650AEEBE993A70B03BB99571BCBDDC27C361322C28B586D8A772CE4E" },
+  { name = "varint", version = "1.7.0", build_tools = ["mix"], requirements = [], otp_app = "varint", source = "hex", outer_checksum = "262076D89586602C1A8C0603DC6656D1C2E3830110BE6320B2FBD012BDA134AD" },
 ]
 
 [requirements]

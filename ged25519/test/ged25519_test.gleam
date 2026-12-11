@@ -6,7 +6,8 @@ pub fn main() -> Nil {
   gleeunit.main()
 }
 
-pub const secret_key_hex = "E2D1F619126D734D309C78B5D623A96ECABD84E032386BDAE89CB61D52597388"
+pub const secret_key_hex =
+  "E2D1F619126D734D309C78B5D623A96ECABD84E032386BDAE89CB61D52597388"
 
 pub fn derive_public_key_test() {
   let assert Ok(secret_key) = bit_array.base16_decode(secret_key_hex)
